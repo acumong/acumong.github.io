@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费网页_免费网页制作工具_在线免费建站平台</title>
+<meta name="description" content="免费网页平台提供在线免费建站、免费网页制作工具与网页模板，零代码快速搭建个人主页和企业网站，支持响应式设计、SEO优化与免费域名。">
+<meta name="keywords" content="免费网页,免费网页制作,免费建站,在线免费建站,免费网页模板">
+<link rel="canonical" href="https://www.mianfeiwangye.example/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="免费网页_免费网页制作工具_在线免费建站平台">
+<meta property="og:description" content="免费网页平台提供在线免费建站、免费网页制作工具与网页模板，零代码快速搭建个人主页和企业网站。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费网页",
+  "url": "https://www.mianfeiwangye.example/",
+  "inLanguage": "zh-CN",
+  "description": "免费网页在线免费建站与网页制作工具平台",
+  "publisher": {
+    "@type": "Organization",
+    "name": "免费网页",
+    "url": "https://www.mianfeiwangye.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mianfeiwangye.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-dark:#1c47b8;
+  --brand-soft:#e8efff;
+  --accent:#00c2a8;
+  --ink:#15203a;
+  --ink-2:#3d4a68;
+  --muted:#66738f;
+  --line:#dfe5f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(24,44,94,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,107,255,.35);
+}
+.site-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .9rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:active{transform:scale(.96)}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.05rem;border-radius:10px;
+  font-weight:700;font-size:.92rem;border:none;cursor:pointer;
+  transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:.5rem 5vw 1rem}
+  .site-nav a{padding:.7rem .8rem}
+  .header-cta{display:none}
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(circle at 12% 18%,rgba(47,107,255,.16),transparent 48%),
+    radial-gradient(circle at 88% 8%,rgba(0,194,168,.16),transparent 46%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;
+  margin-bottom:1rem;
+}
+.badge .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:1.05rem;color:var(--ink-2);max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.2rem}
+.btn{
+  display:inline-block;border-radius:12px;padding:.8rem 1.5rem;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1rem}
+.hero-stats div{min-width:92px}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1rem;position:relative;overflow:hidden;
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:var(--muted);padding-top:.7rem}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+}
+
+/* Section base */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head p{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:.12em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Feature grid */
+.grid-features{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d7ff}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.08rem;margin-bottom:.35rem}
+.feature p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.1rem;counter-reset:s}
+.step{
+  background:linear-gradient(180deg,#fff,#f9fbff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:#c7d5ff;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* Templates with filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(47,107,255,.28)}
+.search-box{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  min-width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,255,.15)}
+
+.tpl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1.2rem}
+.tpl{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.tpl:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.tpl img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tpl-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tpl-body h3{font-size:1.02rem;margin:0}
+.tpl-body p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.tpl-tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{font-size:.76rem;background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.12rem .5rem;font-weight:600}
+.tpl-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:0 1rem 1rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:#ffeef1;border-color:#ffb3c0;color:#d6274a}
+.like-btn span{font-variant-numeric:tabular-nums}
+.fav-btn{
+  background:none;border:none;cursor:pointer;font-size:1.05rem;color:#9aa7c2;
+  transition:transform .18s,color .18s;
+}
+.fav-btn.faved{color:#f2a900;transform:scale(1.12)}
+.empty-msg{color:var(--muted);padding:1.2rem 0}
+
+@media (max-width:700px){
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+}
+
+/* Comparison table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-weight:800}
+tbody tr:hover{background:#f7f9ff}
+tbody tr:last-child td{border-bottom:none}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:52rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq button:hover{background:#f6f9ff}
+.faq .qa{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq.open .qa{max-height:16rem;padding-bottom:1rem}
+.faq .qa p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.faq .chev{transition:transform .25s;color:var(--brand)}
+.faq.open .chev{transform:rotate(180deg)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#5a8bff 55%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:.3rem}
+.cta-band p{margin:0;color:rgba(255,255,255,.9);max-width:34rem}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#eef3ff}
+
+/* Footer */
+.site-footer{background:#101a33;color:#c3cde4;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c3cde4;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8fa0c2;
+}
+.footer-tools{display:flex;gap:.6rem;flex-wrap:wrap}
+.tool-btn{
+  background:rgba(255,255,255,.1);color:#dce5f8;border:none;border-radius:8px;
+  padding:.4rem .8rem;font-size:.82rem;cursor:pointer;
+}
+.tool-btn:hover{background:rgba(255,255,255,.2)}
+
+@media (max-width:760px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#101a33;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,51,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.5rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+.input-field{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;
+  font-size:.92rem;margin-top:.4rem;
+}
+.input-field:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,255,.15)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,107,255,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="免费网页首页">
+      <span class="logo-mark" aria-hidden="true">免</span>免费网页
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#steps">建站流程</a></li>
+        <li><a href="#templates">免费模板</a></li>
+        <li><a href="#compare">方案对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#start" id="topCta">立即免费建站</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span>2026 全新升级 · 零代码在线建站</span>
+        <h1>用<span>免费网页</span>工具，把想法变成可上线的网站</h1>
+        <p class="hero-lead">免费网页平台把建站流程压缩成“选模板—改内容—点发布”三步。无需服务器、无需写代码，拖拽即可完成响应式页面，并自带 SEO 基础设置与移动端适配，让个人主页、作品集与小型企业官网在一天内上线。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览免费网页模板</a>
+          <a class="btn btn-ghost" href="#features">了解免费建站能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>120+</b><span>免费网页模板</span></div>
+          <div><b>3 分钟</b><span>完成首版搭建</span></div>
+          <div><b>0 元</b><span>基础版建站成本</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=900" alt="设计师在笔记本上使用免费网页编辑器搭建响应式网站界面" loading="eager" width="900" height="675">
+        <figcaption>免费网页编辑器实时预览：桌面、平板与手机三端同步适配。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Core Capabilities</span>
+        <h2>免费网页建站能做到什么</h2>
+        <p>免费网页并非“阉割版工具”。基础版已经覆盖了完整的内容管理、响应式布局与搜索引擎优化设置，足以支撑长期运营的个人站点与小型企业官网。</p>
+      </div>
+      <div class="grid-features">
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">▦</div>
+          <h3>可视化拖拽编辑</h3>
+          <p>区块、图文、按钮与表单均可直接拖动排序，改动后立即在画布上看到效果，免费网页制作不再依赖前端开发。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">↔</div>
+          <h3>流式响应式布局</h3>
+          <p>使用百分比、vw 与弹性网格自动伸缩，图片设置最大宽度后不溢出容器，适配 768px 与 1024px 等常见断点。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>SEO 基础配置</h3>
+          <p>自动生成语义化标题层级、meta description 与结构化数据，页面加载轻量，降低首屏时间对排名的拖累。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>免费域名与证书</h3>
+          <p>发布后可获得二级免费域名与自动签发 HTTPS 证书，让访客在浏览器地址栏直接看到安全连接标识。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">☰</div>
+          <h3>表单与留言收集</h3>
+          <p>内置联系表单、预约表单与留言箱，提交内容汇总到后台，适合收集合作咨询与用户反馈。</p>
+        </article>
+        <article class="feature reveal">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>移动端优先体验</h3>
+          <p>默认以手机宽度为设计起点，导航自动折叠为菜单，图片与文字按屏幕宽度重排，阅读与点击都更顺手。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="steps">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Workflow</span>
+        <h2>四步完成一个可上线的免费网页</h2>
+        <p>从注册到发布，免费建站流程保持在一条主线内，每一步都有明确的验收标准，避免中途返工。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <h3>选择模板起点</h3>
+          <p>按行业与页面类型筛选，个人主页、作品集、活动页与官网首页均有对应骨架，省去从空白页摸索的时间。</p>
+        </article>
+        <article class="step reveal">
+          <h3>替换图文内容</h3>
+          <p>直接点击文字修改标题与正文，图片上传后自动压缩，免费网页模板的区块顺序也能按需增删。</p>
+        </article>
+        <article class="step reveal">
+          <h3>检查三端效果</h3>
+          <p>在桌面、平板与手机三种预览模式间切换，确认导航折叠、字体大小与图片裁切都没有溢出。</p>
+        </article>
+        <article class="step reveal">
+          <h3>绑定域名并发布</h3>
+          <p>使用免费二级域名即可上线，也可绑定自有域名，HTTPS 证书自动签发，发布后立即可被搜索引擎抓取。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="templates">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Templates</span>
+        <h2>精选免费网页模板</h2>
+        <p>以下模板均可免费使用基础版，切换分类或输入关键词即可筛选，收藏喜欢的模板方便下次直接套用。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="模板分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="个人" aria-pressed="false">个人主页</button>
+        <button class="chip" data-cat="企业" aria-pressed="false">企业官网</button>
+        <button class="chip" data-cat="作品" aria-pressed="false">作品集</button>
+        <button class="chip" data-cat="活动" aria-pressed="false">活动专题</button>
+        <div class="search-box">
+          <label class="sr-only" for="tplSearch" style="position:absolute;left:-999px">搜索模板</label>
+          <input id="tplSearch" type="search" placeholder="搜索模板关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="tpl-grid" id="tplGrid">
+        <article class="tpl" data-cat="个人" data-name="极简个人主页 免费网页 名片 履历">
+          <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800" alt="极简风格的免费网页个人主页模板首屏展示" loading="lazy" width="800" height="500">
+          <div class="tpl-body">
+            <h3>极简个人主页</h3>
+            <p>适合顾问与自由职业者，一屏呈现头像、简介与联系方式，移动端自动堆叠为纵向卡片。</p>
+            <div class="tpl-tags"><span class="tag">个人</span><span class="tag">响应式</span></div>
+          </div>
+          <div class="tpl-foot">
+            <button class="like-btn" data-count="86"><span aria-hidden="true">👍</span><span class="num">86</span> 有用</button>
+            <button class="fav-btn" aria-label="收藏极简个人主页模板" title="收藏">☆</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="企业" data-name="科技企业官网 免费建站 产品 展示">
+          <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800" alt="科技企业官网免费网页模板的团队与产品模块布局" loading="lazy" width="800" height="500">
+          <div class="tpl-body">
+            <h3>科技企业官网</h3>
+            <p>包含首页横幅、能力矩阵、客户案例与联系表单，网格布局在宽屏下自动扩展为三列。</p>
+            <div class="tpl-tags"><span class="tag">企业</span><span class="tag">SEO</span></div>
+          </div>
+          <div class="tpl-foot">
+            <button class="like-btn" data-count="124"><span aria-hidden="true">👍</span><span class="num">124</span> 有用</button>
+            <button class="fav-btn" aria-label="收藏科技企业官网模板" title="收藏">☆</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="作品" data-name="摄影作品集 画廊 免费网页 图片">
+          <img src="https://images.pexels.com/photos/1264210/pexels-photo-1264210.jpeg?auto=compress&cs=tinysrgb&w=800" alt="摄影师作品集免费网页模板的网格画廊界面" loading="lazy" width="800" height="500">
+          <div class="tpl-body">
+            <h3>摄影作品集画廊</h3>
+            <p>瀑布流图片墙配合灯箱大图，图片统一设置不溢出容器，适合摄影师与插画师展示成组作品。</p>
+            <div class="tpl-tags"><span class="tag">作品</span><span class="tag">图片</span></div>
+          </div>
+          <div class="tpl-foot">
+            <button class="like-btn" data-count="97"><span aria-hidden="true">👍</span><span class="num">97</span> 有用</button>
+            <button class="fav-btn" aria-label="收藏摄影作品集画廊模板" title="收藏">☆</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="活动" data-name="发布会活动专题 免费网页 报名 倒计时">
+          <img src="https://images.pexels.com/photos/2774556/pexels-photo-2774556.jpeg?auto=compress&cs=tinysrgb&w=800" alt="线下发布会活动专题免费网页模板的报名区块设计" loading="lazy" width="800" height="500">
+          <div class="tpl-body">
+            <h3>活动专题页</h3>
+            <p>以时间轴呈现议程，报名按钮吸底显示，适合发布会对谈、沙龙与线上直播的快速落地。</p>
+            <div class="tpl-tags"><span class="tag">活动</span><span class="tag">表单</span></div>
+          </div>
+          <div class="tpl-foot">
+            <button class="like-btn" data-count="63"><span aria-hidden="true">👍</span><span class="num">63</span> 有用</button>
+            <button class="fav-btn" aria-label="收藏活动专题页模板" title="收藏">☆</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="企业" data-name="本地商家门店 免费网页 到店 预约">
+          <img src="https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg?auto=compress&cs=tinysrgb&w=800" alt="本地门店商家免费网页模板的服务介绍与预约模块" loading="lazy" width="800" height="500">
+          <div class="tpl-body">
+            <h3>本地门店官网</h3>
+            <p>突出地址、营业时间与预约入口，地图与电话按钮一键触发，适合餐饮、美业与教培门店。</p>
+            <div class="tpl-tags"><span class="tag">企业</span><span class="tag">本地</span></div>
+          </div>
+          <div class="tpl-foot">
+            <button class="like-btn" data-count="78"><span aria-hidden="true">👍</span><span class="num">78</span> 有用</button>
+            <button class="fav-btn" aria-label="收藏本地门店官网模板" title="收藏">☆</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="个人" data-name="博客写作 免费网页 专栏 文章">
+          <img src="https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg?auto=compress&cs=tinysrgb&w=800" alt="写作博主博客免费网页模板的文章列表与侧栏布局" loading="lazy" width="800" height="500">
+          <div class="tpl-body">
+            <h3>写作博客专栏</h3>
+            <p>文章列表加标签筛选，正文行宽控制在舒适阅读区间，适合长期更新的专栏与知识分享站点。</p>
+            <div class="tpl-tags"><span class="tag">个人</span><span class="tag">内容</span></div>
+          </div>
+          <div class="tpl-foot">
+            <button class="like-btn" data-count="112"><span aria-hidden="true">👍</span><span class="num">112</span> 有用</button>
+            <button class="fav-btn" aria-label="收藏写作博客专栏模板" title="收藏">☆</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg" hidden>没有匹配的免费网页模板，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="compare">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Compare</span>
+        <h2>免费建站方案与常见方式对比</h2>
+        <p>不同建站方式在成本、上手难度与后续维护上的差异，决定了它适合哪类使用者。以下对比基于基础版功能。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption style="position:absolute;left:-9999px">免费网页建站方式对比表</caption>
+          <thead>
+            <tr><th scope="col">建站方式</th><th scope="col">上手难度</th><th scope="col">费用</th><th scope="col">移动端适配</th><th scope="col">适合人群</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>免费网页可视化建站</td><td>低，拖拽即可</td><td>基础版 0 元</td><td>自动响应式</td><td>个人、门店、小团队</td></tr>
+            <tr><td>手工编写 HTML 页面</td><td>中，需要基础语法</td><td>需自购空间</td><td>需自行编写媒体查询</td><td>有前端经验者</td></tr>
+            <tr><td>开源建站系统</td><td>中高，需部署维护</td><td>服务器与插件费用</td><td>依赖主题质量</td><td>有运维能力的团队</td></tr>
+            <tr><td>定制开发</td><td>高，需沟通周期</td><td>数千元起</td><td>按需求实现</td><td>预算充足的企业</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于免费网页的常见问题</h2>
+        <p>整理自真实用户咨询，点击问题即可展开查看细节说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq reveal">
+          <button type="button" aria-expanded="false">免费网页真的完全免费吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="qa"><p>基础版建站、二级域名、HTTPS 与模板使用均不收费，可用于个人与小型商业站点。若需要更快的访问速度、独立域名与团队协作权限，可再考虑升级方案，但这不是上线所必需的。</p></div>
+        </div>
+        <div class="faq reveal">
+          <button type="button" aria-expanded="false">不会写代码也能做好免费网页制作吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="qa"><p>可以。编辑器采用区块化操作，文字、图片、按钮都是可点击对象，调整顺序只需拖动。响应式规则已内置，你无需理解媒体查询也能得到适配手机的页面。</p></div>
+        </div>
+        <div class="faq reveal">
+          <button type="button" aria-expanded="false">用免费网页模板建的站会被搜索引擎收录吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="qa"><p>页面默认输出语义化结构、唯一的 h1 与完整的 meta 信息，发布后可在线提交站点地图。保持内容原创与更新频率，收录只是时间问题。</p></div>
+        </div>
+        <div class="faq reveal">
+          <button type="button" aria-expanded="false">以后想换到自有域名，需要重新做一遍页面吗？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="qa"><p>不需要。站点内容与域名是分离的两部分，在后台添加自有域名并完成解析后即可切换，原有页面、图片与表单数据都会保留。</p></div>
+        </div>
+        <div class="faq reveal">
+          <button type="button" aria-expanded="false">上传的图片会不会把页面拖得很慢？<span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="qa"><p>上传时系统会自动压缩并生成多尺寸版本，页面按屏幕宽度加载合适尺寸的画质，同时图片设置了不溢出容器的规则，兼顾清晰度与加载速度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>现在就开始你的免费网页</h2>
+          <p>选一个模板，十分钟做出第一版，发布后再慢慢打磨内容。免费建站的成本门槛已经降到最低。</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="#templates">挑选免费网页模板</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费网页</h3>
+        <p style="font-size:.9rem;color:#a9b6d1">基于响应式布局与零代码编辑器的免费建站平台，帮助个人与小团队用最低成本拥有属于自己的网页。</p>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#templates">免费网页模板</a></li>
+          <li><a href="#steps">建站流程</a></li>
+          <li><a href="#compare">方案对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#templates">模板筛选</a></li>
+          <li><a href="#start">快速开始</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#features">免费建站说明</a></li>
+          <li><a href="#compare">对比其他方式</a></li>
+          <li><a href="#faq">域名与证书</a></li>
+          <li><a href="#templates">作品集模板</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费网页 · 在线免费建站与网页制作平台</span>
+      <div class="footer-tools">
+        <button class="tool-btn" id="copyLink">复制页面链接</button>
+        <button class="tool-btn" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享免费网页</h3>
+    <p>把页面链接发送给同事或朋友，一起挑选合适的免费网页模板。</p>
+    <label for="shareLink" style="font-size:.85rem;color:#66738f">页面链接</label>
+    <input class="input-field" id="shareLink" type="text" readonly>
+    <div class="modal-actions">
+      <button class="tool-btn" style="background:#eef2fb;color:#15203a" id="modalClose">关闭</button>
+      <button class="btn btn-primary" style="padding:.55rem 1.1rem;font-size:.9rem" id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 导航当前区块高亮 */
+  var navLinks=Array.prototype.slice.call(siteNav.querySelectorAll('a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id='#'+en.target.id;
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href')===id ? 'true':'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    ['features','steps','templates','compare','faq'].forEach(function(id){
+      var el=document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+
+  /* 模板筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.tpl'));
+  var searchInput=document.getElementById('tplSearch');
+  var emptyMsg=document.getElementById('emptyMsg');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var name=(card.getAttribute('data-name')+' '+card.textContent).toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okQ=(q===''||name.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    emptyMsg.hidden=shown>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n=Math.max(0,n-1);
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n=n+1;
+        showToast('感谢你的反馈');
+      }
+      btn.setAttribute('data-count',n);
+      numEl.textContent=n;
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('faved');
+      btn.textContent=on?'★':'☆';
+      btn.setAttribute('aria-label',on?'已收藏，点击取消':'收藏该模板');
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var btn=item.querySelector('button');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast(okMsg);},function(){fallbackCopy(text,okMsg);});
+    }else{
+      fallbackCopy(text,okMsg);
+    }
+  }
+  function fallbackCopy(text,okMsg){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast(okMsg);}catch(e){showToast('复制失败，请手动复制');}
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click',function(){
+    copyText(location.href,'页面链接已复制');
+  });
+
+  /* 分享弹窗 */
+  var shareModal=document.getElementById('shareModal');
+  var shareLink=document.getElementById('shareLink');
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    shareLink.value=location.href;
+    shareModal.classList.add('show');
+    shareLink.focus();
+    shareLink.select();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    shareModal.classList.remove('show');
+  });
+  document.getElementById('modalCopy').addEventListener('click',function(){
+    copyText(shareLink.value,'链接已复制，快去分享');
+    shareModal.classList.remove('show');
+  });
+  shareModal.addEventListener('click',function(e){
+    if(e.target===shareModal) shareModal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') shareModal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 顶部 CTA 提示 */
+  document.getElementById('topCta').addEventListener('click',function(){
+    showToast('向下查看免费网页模板');
+  });
+
+  /* 滚动显现动画 */
+  var reveals=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var rObs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          rObs.unobserve(en.target);
+        }
+      });
+    },{threshold:0.12});
+    reveals.forEach(function(el){rObs.observe(el);});
+  }else{
+    reveals.forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
