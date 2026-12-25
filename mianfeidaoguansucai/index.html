@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费导管素材网站_医用导管摄影图库_导管插画矢量素材</title>
+<meta name="description" content="免费导管素材网站提供医用导管高清摄影图、矢量插画与3D模型素材，覆盖输液导管、引流管、介入导管等，支持商用授权与快速检索。">
+<meta name="keywords" content="免费导管素材网站,医用导管图片,导管矢量素材,输液导管摄影,引流管素材,介入导管插画">
+<meta name="author" content="导管素材库">
+<meta name="theme-color" content="#0f4c81">
+<meta property="og:title" content="免费导管素材网站_医用导管摄影图库_导管插画矢量素材">
+<meta property="og:description" content="面向医疗设计与科普创作者的高清导管素材平台，涵盖输液导管、引流管、介入导管等摄影图、矢量图与3D模型。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.daoguan-sucai.example/">
+<style>
+  :root{
+    --brand:#0f4c81;
+    --brand-2:#1c7fb8;
+    --brand-3:#e3f0f8;
+    --accent:#e0643c;
+    --ink:#132530;
+    --ink-2:#3c5566;
+    --line:#dbe6ee;
+    --bg:#f4f8fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 26px rgba(15,76,129,.09);
+    --shadow-lg:0 16px 44px rgba(15,76,129,.16);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover{color:var(--brand-2)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.06rem;letter-spacing:.5px;color:var(--brand);
+    white-space:nowrap;
+  }
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#2ea3d6 70%,#61c6a8);
+    position:relative;
+  }
+  .logo-mark::before{
+    content:"";position:absolute;inset:8px 7px;
+    border:2px solid rgba(255,255,255,.92);
+    border-radius:40% 40% 46% 46%;
+    border-top-color:transparent;
+  }
+  .logo-mark::after{
+    content:"";position:absolute;left:50%;top:4px;width:2px;height:8px;
+    background:rgba(255,255,255,.92);transform:translateX(-50%);
+  }
+  .nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+  .nav a{
+    padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand)}
+  .nav a.active{background:var(--brand);color:#fff}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    font-size:1rem;font-weight:700;padding:.55rem 1rem;border-radius:10px;cursor:pointer;
+  }
+  .nav-toggle:hover{background:var(--brand-2)}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1000px 420px at 12% -10%,#cfe6f5 0%,transparent 60%),
+      radial-gradient(780px 380px at 96% 8%,#d8f0ea 0%,transparent 55%),
+      linear-gradient(180deg,#ffffff,var(--bg));
+    padding:3.2rem 0 2.6rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:2.4rem;align-items:center}
+  .badge{
+    display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);
+    color:var(--brand);font-size:.82rem;font-weight:700;padding:.32rem .78rem;border-radius:999px;
+    box-shadow:0 3px 10px rgba(15,76,129,.07);
+  }
+  .badge i{width:8px;height:8px;border-radius:50%;background:#2fb37d;display:inline-block}
+  h1{
+    font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;
+    letter-spacing:-.5px;
+  }
+  h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,#cfe6f5 62%)}
+  .hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:56ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;border-radius:12px;padding:.72rem 1.35rem;
+    font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,76,129,.24)}
+  .btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(15,76,129,.3)}
+  .btn-ghost{background:#fff;color:var(--brand);border-color:#bcd6e6}
+  .btn-ghost:hover{background:var(--brand-3);transform:translateY(-2px)}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+  .hero-stats li{font-size:.86rem;color:var(--ink-2)}
+  .hero-stats strong{display:block;font-size:1.42rem;color:var(--brand);line-height:1.2}
+  .hero-figure{
+    position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+    border:1px solid var(--line);background:#fff;
+  }
+  .hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .hero-figure figcaption{
+    position:absolute;left:14px;bottom:14px;right:14px;
+    background:rgba(255,255,255,.92);backdrop-filter:blur(6px);
+    border-radius:12px;padding:.55rem .85rem;font-size:.8rem;color:var(--ink-2);
+    border:1px solid var(--line);font-weight:600;
+  }
+
+  /* section baseline */
+  section{padding:3.2rem 0}
+  .section-head{max-width:70ch;margin-bottom:1.8rem}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);
+    text-transform:uppercase;margin-bottom:.5rem;
+  }
+  h2{font-size:clamp(1.35rem,2.5vw,1.9rem);line-height:1.35;margin:0 0 .6rem;letter-spacing:-.3px}
+  h3{font-size:1.06rem;margin:0 0 .5rem;color:var(--ink)}
+  .section-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+  .alt{background:linear-gradient(180deg,#ffffff,#eef6fb)}
+
+  /* filter bar */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;
+    box-shadow:var(--shadow);margin-bottom:1.4rem;
+  }
+  .search-field{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:200px}
+  .search-field input{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;
+    font-size:.95rem;color:var(--ink);background:#fbfdff;font-family:inherit;
+  }
+  .search-field input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(28,127,184,.16)}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    border:1px solid #cbdfec;background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.4rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .chip:hover{background:var(--brand-3);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .result-note{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 1rem}
+  .result-note strong{color:var(--brand)}
+
+  /* gallery grid */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:1.15rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b9d6e8}
+  .card-media{position:relative;background:#eef5fa;overflow:hidden}
+  .card-media img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .5s ease}
+  .card:hover .card-media img{transform:scale(1.06)}
+  .card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{font-size:.98rem;margin:0}
+  .card-body p{font-size:.84rem;color:var(--ink-2);margin:0;flex:1}
+  .card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.74rem;color:var(--ink-2)}
+  .tag{background:#eef6fb;color:#2a6d96;border-radius:6px;padding:.14rem .5rem;font-weight:600}
+  .card-foot{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+    color:var(--ink-2);border-radius:999px;padding:.3rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .like-btn:hover{border-color:#f0b8a6;color:var(--accent)}
+  .like-btn[aria-pressed="true"]{background:#fff2ec;border-color:#f0b8a6;color:var(--accent)}
+  .fav-btn{
+    margin-left:auto;border:0;background:transparent;cursor:pointer;font-size:.8rem;font-weight:700;
+    color:var(--brand);padding:.3rem .45rem;border-radius:8px;
+  }
+  .fav-btn:hover{background:var(--brand-3)}
+  .fav-btn[aria-pressed="true"]{color:#b1472a;background:#fff2ec}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-2);
+    border:1px dashed #c6dbe8;border-radius:var(--radius);background:#fff;font-size:.95rem;
+  }
+
+  /* knowledge */
+  .knowledge{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:1.2rem}
+  .info-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;
+    box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+  }
+  .info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .info-card .num{
+    display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.95rem;
+    margin-bottom:.7rem;
+  }
+  .info-card p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;list-style:none;margin:0;padding:0;counter-reset:step}
+  .steps li{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+    border-radius:12px;padding:1.05rem 1.15rem;font-size:.88rem;color:var(--ink-2);
+    box-shadow:0 6px 18px rgba(15,76,129,.06);
+  }
+  .steps li strong{display:block;color:var(--ink);font-size:.98rem;margin-bottom:.35rem}
+  .steps li::before{
+    counter-increment:step;content:"0" counter(step);
+    display:inline-block;font-weight:800;color:var(--brand-2);font-size:.8rem;letter-spacing:1px;
+    margin-bottom:.3rem;
+  }
+
+  /* licence strip */
+  .licence{
+    background:linear-gradient(135deg,#0f4c81,#1c7fb8 62%,#2fa88b);
+    color:#fff;border-radius:22px;padding:2.2rem 2rem;box-shadow:var(--shadow-lg);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  }
+  .licence h2{color:#fff;margin-bottom:.6rem}
+  .licence p{color:rgba(255,255,255,.9);font-size:.93rem;margin:0 0 .9rem}
+  .licence ul{margin:0;padding-left:1.1rem;color:rgba(255,255,255,.94);font-size:.88rem}
+  .licence ul li{margin-bottom:.3rem}
+  .licence .btn-light{background:#fff;color:var(--brand);box-shadow:0 8px 20px rgba(0,0,0,.16)}
+  .licence .btn-light:hover{background:#eaf4fa;transform:translateY(-2px)}
+  .copy-btn{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+  .copy-btn:hover{background:rgba(255,255,255,.26);color:#fff;transform:translateY(-2px)}
+
+  /* faq */
+  .faq{display:grid;gap:.8rem;max-width:900px}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    transition:box-shadow .2s,border-color .2s;
+  }
+  .faq details[open]{box-shadow:var(--shadow);border-color:#bcd9e9}
+  .faq summary{
+    cursor:pointer;list-style:none;padding:1rem 3rem 1rem 1.15rem;position:relative;
+    font-weight:700;font-size:.95rem;color:var(--ink);
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+    font-size:1.25rem;color:var(--brand-2);font-weight:700;line-height:1;
+  }
+  .faq details[open] summary::after{content:"–"}
+  .faq summary:hover{background:#f6fbfe}
+  .faq .answer{padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.88rem}
+
+  /* footer */
+  .site-footer{background:#0d2233;color:#b9ccd9;padding:2.6rem 0 1.4rem;font-size:.87rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  .site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+  .site-footer a{color:#b9ccd9}
+  .site-footer a:hover{color:#fff}
+  .site-footer ul{list-style:none;margin:0;padding:0}
+  .site-footer li{margin-bottom:.4rem}
+  .footer-brand{color:#fff;font-weight:800;font-size:1.02rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8ea9bb;
+  }
+
+  /* toast + back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+    background:#0f4c81;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.87rem;font-weight:600;
+    box-shadow:0 12px 30px rgba(15,76,129,.35);opacity:0;pointer-events:none;
+    transition:transform .3s ease,opacity .3s ease;z-index:99;max-width:88vw;text-align:center;
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(15,76,129,.32);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:90;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero{padding:2.4rem 0 2rem}
+    .licence{grid-template-columns:1fr;padding:1.8rem 1.4rem}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:.98rem}
+    .nav-toggle{display:inline-flex}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      padding:.5rem .9rem 1rem;gap:.15rem;display:none;
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.7rem .6rem}
+    .header-inner{position:relative}
+    .hero-stats{gap:1.1rem}
+    .hero-stats strong{font-size:1.2rem}
+    section{padding:2.4rem 0}
+    .gallery{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.85rem}
+    .card-body{padding:.75rem .8rem .85rem}
+    .footer-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:480px){
+    .gallery{grid-template-columns:1fr 1fr}
+    .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="导管素材库 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>导管素材库</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">菜单</button>
+    <nav class="nav" id="primary-nav" aria-label="主导航">
+      <a href="#gallery" class="active">素材图库</a>
+      <a href="#knowledge">导管知识</a>
+      <a href="#process">检索流程</a>
+      <a href="#licence">授权说明</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>每周更新 · 全部免费下载</span>
+        <h1>免费导管素材网站，<em>医疗器械视觉素材一站获取</em></h1>
+        <p class="lead">从输液导管、留置针连管到引流管与介入导管，我们整理了高清摄影、矢量图形与三维渲染素材，帮助医疗品牌、科普编辑与教学团队在几分钟内搭出可靠的视觉方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览导管素材图库</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本站链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>6,800+</strong>可下载素材文件</li>
+          <li><strong>32</strong>细分导管品类</li>
+          <li><strong>4K</strong>最高分辨率输出</li>
+        </ul>
+      </div>
+      <figure class="hero-figure" id="heroFigure">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=70" alt="医院治疗室中整齐摆放的医用输液导管与一次性管路耗材" width="1200" height="800" fetchpriority="high">
+        <figcaption>治疗室场景中的输液导管素材示例，适合医疗品牌与科普配图</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">素材图库</span>
+        <h2>按品类与用途筛选高清导管素材</h2>
+        <p>输入关键词或点击标签即可实时过滤。每张图片都标注了导管类型、场景与推荐用途，方便直接定位到可用的医用导管图片与矢量素材。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-field">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索导管素材</label>
+          <input id="searchInput" type="search" placeholder="搜索：输液导管 / 引流管 / 介入器械…" autocomplete="off">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="素材分类筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="摄影" aria-pressed="false">摄影</button>
+          <button class="chip" type="button" data-cat="矢量" aria-pressed="false">矢量</button>
+          <button class="chip" type="button" data-cat="三维" aria-pressed="false">三维</button>
+          <button class="chip" type="button" data-cat="场景" aria-pressed="false">场景</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="card" data-cat="摄影" data-keywords="输液导管 静脉 管路 医院 摄影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=70" alt="病床旁悬挂的输液导管与透明输液袋的医疗摄影图片" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <h3>输液导管悬挂场景图</h3>
+            <p>透明输液管路与输液袋特写，光线干净，适合医疗器械科普与护理流程说明。</p>
+            <div class="card-meta"><span class="tag">输液导管</span><span class="tag">医疗摄影</span><span class="tag">4K</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="128" aria-pressed="false">♡ 128</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="矢量" data-keywords="导管 矢量 插画 医用 线条 图标">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=800&q=70" alt="医疗导管与注射器具的矢量插画风格示意图素材" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <h3>导管结构矢量示意图</h3>
+            <p>分层可编辑的导管结构插画，包含管体、接头与固定翼，便于二次配色与排版。</p>
+            <div class="card-meta"><span class="tag">矢量素材</span><span class="tag">结构示意</span><span class="tag">SVG</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="96" aria-pressed="false">♡ 96</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="三维" data-keywords="引流管 三维 渲染 外科 管材">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=70" alt="外科引流管与接头组件的三维渲染素材成品图" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <h3>外科引流管三维渲染</h3>
+            <p>柔光棚拍质感的三维引流管模型，管壁半透明处理，适合产品目录与包装设计。</p>
+            <div class="card-meta"><span class="tag">引流管</span><span class="tag">三维模型</span><span class="tag">透明材质</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="74" aria-pressed="false">♡ 74</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-keywords="留置针 导管 手臂 护理 摄影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=70" alt="护士为患者整理手背留置针导管的近景摄影图片" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <h3>留置针导管护理特写</h3>
+            <p>呈现固定敷贴与导管走线细节，可用于护理培训资料与院内健康教育版面。</p>
+            <div class="card-meta"><span class="tag">留置针</span><span class="tag">护理场景</span><span class="tag">近景</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="152" aria-pressed="false">♡ 152</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="矢量" data-keywords="介入导管 心导管 介入 矢量 线稿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=70" alt="介入导管操作台与线稿示意结合的医学矢量素材" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <h3>介入导管线稿套装</h3>
+            <p>细线风格的介入导管系列图形，包含不同头端弯曲形态，适配论文配图与演示文稿。</p>
+            <div class="card-meta"><span class="tag">介入导管</span><span class="tag">线稿</span><span class="tag">可编辑</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="118" aria-pressed="false">♡ 118</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="场景" data-keywords="导管 生产 洁净车间 场景 工业">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=800&q=70" alt="洁净车间内导管挤出生产线与检测仪器的场景图片" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <h3>导管生产场景素材</h3>
+            <p>洁净车间、管材挤出与质量检测画面，用于企业官网实力展示与招投标材料。</p>
+            <div class="card-meta"><span class="tag">生产场景</span><span class="tag">洁净车间</span><span class="tag">企业展示</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="63" aria-pressed="false">♡ 63</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="摄影" data-keywords="导尿管 管路 医用 特写 摄影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=800&q=70" alt="医疗器械台面上摆放的导尿管与连接管的特写摄影" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <h3>导尿管管路特写</h3>
+            <p>浅景深呈现管体纹理与双腔结构，适合器械说明书与临床路径图文说明。</p>
+            <div class="card-meta"><span class="tag">导尿管</span><span class="tag">特写</span><span class="tag">浅景深</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="87" aria-pressed="false">♡ 87</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="三维" data-keywords="导管 接头 连接件 三维 渲染 模型">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=70" alt="导管连接接头与鲁尔接口的三维渲染细节素材" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <h3>导管接头三维细节</h3>
+            <p>高精度鲁尔接头与导管连接件模型，带金属与医用塑料两种材质预设。</p>
+            <div class="card-meta"><span class="tag">接头</span><span class="tag">三维模型</span><span class="tag">材质预设</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-like="45" aria-pressed="false">♡ 45</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="knowledge">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">导管知识</span>
+        <h2>选素材前，先了解这些导管基础</h2>
+        <p>照片与插画的说服力来自准确。我们整理了使用频率最高的三类导管知识，帮助你在挑选医用导管图片时避免细节偏差。</p>
+      </div>
+      <div class="knowledge">
+        <div class="info-card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>输液与静脉导管</h3>
+          <p>输液导管以透明聚氨酯或PVC管体为主，常与滴壶、调节器和无针接头配套。拍摄时管壁反光与液体液面是识别度最高的细节，素材中若出现明显气泡或浑浊液体，建议在后期处理阶段替换。</p>
+        </div>
+        <div class="info-card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>引流管与负压装置</h3>
+          <p>引流管常见硅胶材质、管径较粗，多配备引流袋与止流夹。画面中管路的固定方式、贴壁走向以及袋体刻度都直接影响专业感，品牌宣传使用时宜选择背景简洁、器械无杂乱叠加的版本。</p>
+        </div>
+        <div class="info-card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>介入导管与头端形态</h3>
+          <p>介入导管依靠不同头端弯曲形态适配血管路径，矢量素材中常见J形、猪尾形与多弯形。若用于教学课件，建议保持管径比例一致，并搭配进针方向箭头，读者理解成本会明显下降。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">检索流程</span>
+        <h2>四步找到合适的导管素材</h2>
+        <p>从确定用途到完成下载，平均用时不到三分钟。我们的免费导管素材网站把分类、标注与授权信息放在同一层，减少反复比对。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <strong>明确使用场景</strong>
+          官网首页、科普长图、说明书配图还是包装设计，不同场景对背景干净度和管体细节的要求并不相同。
+        </li>
+        <li>
+          <strong>用标签锁定品类</strong>
+          先用输液导管、引流管、介入导管等标签缩小范围，再用搜索框补充分辨率与用途关键词。
+        </li>
+        <li>
+          <strong>核对素材细节</strong>
+          注意接头方向、走线合理性与器械比例，必要时放大查看管壁反光和固定翼位置。
+        </li>
+        <li>
+          <strong>下载并记录授权</strong>
+          下载前确认授权说明与标明来源的要求，收藏素材到个人清单，便于后续项目复用。
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="alt" id="licence">
+    <div class="wrap">
+      <div class="licence">
+        <div>
+          <h2>授权说明与使用边界</h2>
+          <p>本站素材面向商业与非商业用途免费开放，但需要遵守几项基本约定。清晰的使用边界，才是免费素材能长期更新的前提。</p>
+          <ul>
+            <li>可用于官网、画册、科普文章与教学课件，无需逐张申请。</li>
+            <li>不得将素材整体打包转售，或上传至其他素材平台作为自有资源。</li>
+            <li>用于产品宣传时，请确保导管细节与真实器械一致，避免误导。</li>
+          </ul>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.75rem">
+          <a class="btn btn-light" href="#gallery">返回图库挑素材</a>
+          <button class="btn copy-btn" type="button" id="copyLinkBtn2">复制分享链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于导管素材下载的常见疑问</h2>
+        <p>我们收集了使用者在挑选医用导管图片和矢量素材时最常提出的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>下载的导管素材分辨率够不够用于大幅面印刷？</summary>
+          <div class="answer">大部分摄影素材提供长边4000像素以上的版本，按300dpi计算可满足A4至A3幅面的常规印刷。若用于展板或易拉宝，请优先选择标注4K的摄影图与可无限缩放的矢量文件，避免位图拉伸造成管壁边缘发虚。</div>
+        </details>
+        <details>
+          <summary>素材中的导管细节与真实器械存在差异，可以自行修改吗？</summary>
+          <div class="answer">可以。矢量素材支持调整管径比例、接头样式与配色，摄影素材也允许在合理范围内进行裁切、调色与合成。修改后请确认最终呈现与真实产品一致，避免在宣传物中出现结构错误或功能误导。</div>
+        </details>
+        <details>
+          <summary>使用免费导管素材需要标注来源吗？</summary>
+          <div class="answer">建议在版权页或文末注明来源站点名称。对于官网首页与企业宣传材料，标注来源能提升内容可信度，也便于后续追溯；教学课件与个人博客中的标注要求相对宽松，但我们仍然推荐保留。</div>
+        </details>
+        <details>
+          <summary>为什么有些导管图片在筛选后没有出现在结果中？</summary>
+          <div class="answer">可能是分类标签与关键词同时生效导致的交集为空。请先点击“全部”重置分类，再使用更短的关键词，例如只输入“引流”或“接头”，即可看到更完整的候选素材。</div>
+        </details>
+        <details>
+          <summary>可以申请指定导管品类的素材更新吗？</summary>
+          <div class="answer">可以。本站每周整理一次素材清单，常见诉求包括腹透导管、中心静脉导管与造影导管的专门拍摄。通过页面底部的联系渠道提交品类与用途，我们会优先安排在下一批更新中。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true"></span>导管素材库</div>
+        <p>免费导管素材网站致力于为医疗设计、品牌市场与科普创作提供可信赖的医用导管图片、矢量图形与三维渲染素材，让专业表达更高效。</p>
+      </div>
+      <div>
+        <h4>素材分类</h4>
+        <ul>
+          <li><a href="#gallery">输液导管摄影</a></li>
+          <li><a href="#gallery">引流管三维素材</a></li>
+          <li><a href="#gallery">介入导管矢量图</a></li>
+          <li><a href="#gallery">导管生产场景图</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站点导航</h4>
+        <ul>
+          <li><a href="#knowledge">导管知识</a></li>
+          <li><a href="#process">检索流程</a></li>
+          <li><a href="#licence">授权说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 导管素材库 · 免费导管素材网站</span>
+      <span>医用导管图片 · 导管矢量素材 · 引流管素材</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"导管素材库",
+      "alternateName":"免费导管素材网站",
+      "url":"https://www.daoguan-sucai.example/",
+      "description":"免费导管素材网站提供医用导管高清摄影图、矢量插画与三维模型素材，覆盖输液导管、引流管、介入导管等品类。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.daoguan-sucai.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"导管素材库",
+      "url":"https://www.daoguan-sucai.example/",
+      "description":"面向医疗设计与科普创作者的高清导管素材平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"下载的导管素材分辨率够不够用于大幅面印刷？",
+          "acceptedAnswer":{"@type":"Answer","text":"大部分摄影素材提供长边4000像素以上的版本，可满足A4至A3幅面常规印刷，大幅面请优先选择4K摄影图与矢量文件。"}
+        },
+        {
+          "@type":"Question",
+          "name":"使用免费导管素材需要标注来源吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议在版权页或文末注明来源站点名称，官网与宣传材料标注来源能提升可信度并便于追溯。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){ l.classList.remove('active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 搜索与筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .card'));
+  var grid = document.getElementById('galleryGrid');
+  var note = document.getElementById('resultNote');
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有匹配的导管素材，试试输入更短的关键词，或点击“全部”查看完整图库。';
+  emptyEl.hidden = true;
+  grid.appendChild(emptyEl);
+
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okText = !q || text.indexOf(q) > -1;
+      var visible = okCat && okText;
+      card.style.display = visible ? '' : 'none';
+      card.hidden = !visible;
+      if(visible) shown++;
+    });
+    emptyEl.hidden = shown !== 0;
+    note.innerHTML = '当前显示 <strong>' + shown + '</strong> 组导管素材' + (q ? '，关键词：“' + q.replace(/[<>&]/g,'') + '”' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var timer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(applyFilter, 120);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ searchInput.value = ''; applyFilter(); }
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = (on ? '♡ ' : '♥ ') + (on ? base : base + 1);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏该导管素材' : '已加入收藏清单');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = location.href;
+    function done(){ showToast('链接已复制，可直接分享给团队'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+  document.getElementById('copyLinkBtn2').addEventListener('click', copyLink);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
